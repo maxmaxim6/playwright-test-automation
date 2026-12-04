@@ -1,11 +1,16 @@
-# Playwright Login Automation Project
+# Playwright Test Automation Framework
 
-## Description
+![Playwright Tests](https://github.com/maxmaxim6/playwright-login-project/actions/workflows/playwright.yml/badge.svg)
 
-This project demonstrates end-to-end (E2E) test automation using **Playwright**.
-It includes a simple login web application and automated tests written in **JavaScript**, following **Page Object Model (POM)** and **Playwright Fixtures** best practices.
+End-to-end test automation for a login flow, built with **Playwright (JavaScript)**. The suite runs locally, in Docker,
+and on every push through GitHub Actions; a Jenkins pipeline definition is included.
 
-The goal of this project is to showcase practical automation skills suitable for a **Junior QA Automation Engineer** role.
+The app under test is a small login page bundled in `app/`, so the project runs anywhere with no external
+dependencies. The focus is the framework: **Page Object Model**, **fixtures**, separated test data, and CI reporting.
+
+**10 tests** in 4 suites: smoke, negative, validation, and session (login/logout). One negative test deliberately
+documents a defect in the app (any email is accepted with the right password), the way a real bug would be pinned
+down before a fix.
 
 ---
 
@@ -210,4 +215,4 @@ npx playwright show-report
 
 # Author
 
-Automation project created to demonstrate **Playwright automation framework design, Dockerized test execution, and CI integration best practices**.
+Maxim Raykher | [LinkedIn](https://www.linkedin.com/in/max-raykher-999856191/)
