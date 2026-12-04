@@ -1,6 +1,6 @@
 # Playwright Test Automation Framework
 
-![Playwright Tests](https://github.com/maxmaxim6/playwright-login-project/actions/workflows/playwright.yml/badge.svg)
+![Playwright Tests](https://github.com/maxmaxim6/playwright-test-automation/actions/workflows/playwright.yml/badge.svg)
 
 End-to-end test automation for a login flow, built with **Playwright (JavaScript)**. The suite runs locally, in Docker,
 and on every push through GitHub Actions; a Jenkins pipeline definition is included.
@@ -48,7 +48,7 @@ This project demonstrates several important automation concepts:
 # Project Structure
 
 ```
-playwright-login-project/
+playwright-test-automation/
 │
 ├─ app
 │   ├─ login.html
